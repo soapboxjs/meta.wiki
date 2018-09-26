@@ -1,2 +1,1 @@
-[Reference](./reference) | [Guide](./guide) | [FAQ](./faq)
---------- | ----- | ----
+[Reference](./reference) • [Guide](./guide) • [FAQ](./faq)
