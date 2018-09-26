@@ -6,20 +6,25 @@ For any clarification regarding the inner-working of the components, check out t
   * Dev
   * CLI
   * GUI
-* Management
-  * Accretion
-  * Templating
-  * Theming
 * Advanced
   * Lifecycle
   * Configuration
   * Migration
   * Tooling
   * Extending
+* Management
+  * Accretion
+  * Templating
+  * Theming
 * Deployment
-  * Content Management
-  * Static Hosting
-  * CI/CD Tooling
+  * Content management
+  * Static hosting
+  * CI/CD automation
+* Tooling
+  * Rigging set-up
+  * Generating content
+  * Automating development
+  * Overriding configurations
 
 ***
 
