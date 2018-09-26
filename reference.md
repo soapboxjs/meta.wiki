@@ -1,0 +1,13 @@
+Following are each different ways of assimilating **`soapboxjs`** as a software. Together, they should give a complete understanding of [5W1H](https://en.wikipedia.org/wiki/Five_Ws) of the framework.
+
+## File & folder structure
+...
+
+## Components & assembly
+...
+
+## Configuration & defaults
+...
+
+## Tooling & rigging
+...
